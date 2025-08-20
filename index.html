@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>TIFC-DEV-Modules</h1>
+    <!-- Bloqueo de renderización de la página hasta que se cargue el script. -->
+     <!--Se detiene y avanza hasta que se ejecuta el script-->
+    <script src="./js-01-blockscope.js"></script>
+    <script src="./js-02-globalscope.js"></script>
+    <!--Todo se junta en un solo script aunque haya otros documentos
+    Para que no haya un bloqueo a cada script de le puede agregar DEFER
+    <script src="./js-01-blockscope.js"defer></script>
+    Lo que hace que se renderice primero y luego ya se ejecute
+    volviéndolo mucho más eficiente. En un sentido práctico es más común usar 
+    defer para enganchar al usuario y mostrar todo oportunamente-->
+</body>
+</html>
